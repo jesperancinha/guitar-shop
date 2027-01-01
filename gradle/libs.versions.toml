@@ -1,5 +1,5 @@
 [versions]
-apollo = "4.3.3"
+apollo = "5.2.0"
 junit = "6.0.2"
 
 [plugins]
